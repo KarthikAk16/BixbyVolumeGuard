@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bixby Volume Guard</string>
+    <string name="bixby_trigger_label">Sound Bar (Bixby)</string>
+    <string name="tile_label">Sound Bar</string>
+    <string name="accessibility_service_label">Bixby Volume Guard (Key Blocker)</string>
+    <string name="accessibility_service_description">Blocks phantom presses from broken physical Volume Up/Down buttons and optionally maps the Bixby button to open the Sound Bar.</string>
+
+    <string name="notification_channel_name">Volume Spike Guard</string>
+    <string name="notification_title">Volume Guard Active</string>
+    <string name="notification_text">Blocking broken volume buttons &amp; preventing volume spikes</string>
+    <string name="notification_action_sound_bar">Open Sound Bar</string>
+    <string name="shortcut_open_settings">Open Settings</string>
+</resources>
