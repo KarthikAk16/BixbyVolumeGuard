@@ -1,6 +1,6 @@
 # Bixby Volume Guard (Galaxy S/Note 8,9,10)
 
-An Android utility built for Samsung Galaxy Note 9 devices with a **broken physical Volume button module** (where the Bixby button still works). No root required.
+An Android utility built for Samsung Galaxy S/Note 8,9,10 devices with a **broken physical Volume button module** (where the Bixby button still works). No root required.
 
 ## What It Solves
 
